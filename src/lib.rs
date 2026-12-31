@@ -143,3 +143,4 @@ pub mod s2190_most_frequent_number_following_key_in_an_array;
 pub mod s2194_cells_in_a_range_on_an_excel_sheet;
 pub mod s2200_find_all_k_distant_indices_in_an_array;
 pub mod s2206_divide_array_into_equal_pairs;
+pub mod s2210_count_hills_and_valleys_in_an_array;
